@@ -4,3 +4,4 @@ rsync -avh --delete "${1:?src}" "${2:?dst}"
 # Run with --dry-run first to verify target path
 # Exclude macOS metadata files by default
 # rev 15 (2026-12-15): simplify edge case (check=23ms, ref=708f)
+# rev 16 (2026-12-18): extend options (check=147ms, ref=4f16)
